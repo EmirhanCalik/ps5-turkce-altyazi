@@ -1,0 +1,29 @@
+# Copy to config.toml to change settings. Every line is optional; the values
+# below are the defaults.
+
+# Capture card
+camera_index = 0          # see: altyazi cameras
+width = 1920
+height = 1080
+fps = 60
+pixel_format = "auto"     # auto | YUY2 | MJPG
+
+# Subtitle area as fractions of the frame [x0, y0, x1, y1].
+# Check it with: altyazi snapshot  (green box = this area)
+region = [0.08, 0.70, 0.92, 0.97]
+text_threshold = 190      # 0-255; lower it for grey/yellow subtitles
+ocr_interval_ms = 120
+min_ocr_score = 0.6
+ocr_det_size = 736        # lower = faster OCR, higher = better for small text
+ocr_model = "tiny"       # tiny: fast (~90 ms), small: slower (~450 ms)
+
+# Translation
+cache_path = "cache/translations.sqlite"
+offline_model_dir = "models/opus-mt-en-tr-ct2"
+request_timeout_s = 6.0
+
+# Display
+# font_path = "C:/Windows/Fonts/segoeuib.ttf"
+max_font_size = 46
+monitor = -1              # -1 = last monitor (the TV)
+fullscreen = true
